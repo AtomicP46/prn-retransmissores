@@ -1,0 +1,5 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T6,2026-12-02T22:28:47.983886,ORQ,,,,,,teste_iniciado,"TTL insuficiente; nós=S,R1,R2,R3,R4,C; leituras=30"
+T6,2026-12-02T22:28:48.193204,ORQ,,,,,,sensor_iniciado,
+T6,2026-12-02T22:29:46.334815,ORQ,,,,,,aguardando_pendentes,6.0s
+T6,2026-12-02T22:29:52.345884,ORQ,,,,,,teste_finalizado,

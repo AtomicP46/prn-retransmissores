@@ -1,0 +1,37 @@
+{
+  "teste": "T2",
+  "run_id": "T2",
+  "leituras_geradas": 30,
+  "unicas_entregues": 30,
+  "duplicatas_em_C": 30,
+  "taxa_entrega_pct": 100.0,
+  "envios_aceitos_por_no": {
+    "S": 60,
+    "R1": 30,
+    "R2": 30,
+    "R3": 30,
+    "R4": 30,
+    "C": 0
+  },
+  "envios_aceitos_total": 180,
+  "envios_tentados_por_no": {
+    "S": 60,
+    "R1": 30,
+    "R2": 30,
+    "R3": 30,
+    "R4": 30,
+    "C": 0
+  },
+  "erros_de_envio": 0,
+  "recepcoes_por_no": {
+    "S": 0,
+    "R1": 30,
+    "R2": 30,
+    "R3": 30,
+    "R4": 30,
+    "C": 60
+  },
+  "encaminhamentos_retransmissores": 120,
+  "descartes_por_motivo": {},
+  "envios_aceitos_sem_recepcao_confirmada": {}
+}

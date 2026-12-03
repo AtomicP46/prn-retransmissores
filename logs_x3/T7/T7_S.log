@@ -1,0 +1,9 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T7,2026-12-02T22:29:52.595103,S,,,,,,no_iniciado,porta 5000
+T7,2026-12-02T22:29:52.595103,S,S,1,,,3,leitura_gerada,temperatura_c=20.3
+T7,2026-12-02T22:29:52.595103,S,S,1,,R1,2,envio_tentativa,
+T7,2026-12-02T22:29:52.595103,S,S,1,,R1,2,envio_aceito,
+T7,2026-12-02T22:29:52.595103,S,S,1,,R1,2,envio_tentativa,
+T7,2026-12-02T22:29:52.595103,S,S,1,,R1,2,envio_aceito,
+T7,2026-12-02T22:29:52.595103,S,S,,,,,sensor_finalizado,
+T7,2026-12-02T22:29:52.595103,S,,,,,,no_encerrado,

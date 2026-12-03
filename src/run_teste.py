@@ -4,6 +4,7 @@ aplica as falhas e grava os logs em logs/<teste>/.
 Uso (na pasta raiz do projeto, com o .venv ativo):
   python src/run_teste.py T2
   python src/run_teste.py todos
+  python src/run_teste.py todos --fator 3 --logs-dir logs_x3     # triplo de leituras, em outra pasta
 """
 import argparse
 import shutil
@@ -39,7 +40,11 @@ def esperar_texto(arquivo, texto, tentativas=100):
 
 
 def rodar(teste, args):
-    t = TESTES[teste]
+    t = dict(TESTES[teste])
+    if args.fator != 1 and t.get("modo") != "duplicata":       # T7 continua com 1 leitura repetida
+        t["leituras"] *= args.fator
+        if "pausa" in t:
+            t["pausa"] *= args.fator                            # pausa continua na metade das leituras
     pasta = Path(args.logs_dir) / teste
     if pasta.exists():
         shutil.rmtree(pasta)                         # cada teste começa limpo
@@ -107,6 +112,7 @@ def main():
     ap.add_argument("--logs-dir", default="logs")
     ap.add_argument("--intervalo", type=float, default=2.0, help="segundos entre leituras (enunciado: 2)")
     ap.add_argument("--espera-final", type=float, default=6.0, help="espera antes de encerrar os receptores (enunciado: >= 5)")
+    ap.add_argument("--fator", type=int, default=1, help="multiplica o número de leituras (padrão 1 = enunciado; 3 = o triplo)")
     ap.add_argument("--espera-transito", type=float, default=3.0, help="espera após pausar o sensor, antes de desligar nós")
     args = ap.parse_args()
     nomes = list(TESTES) if args.teste.lower() == "todos" else [args.teste.upper()]

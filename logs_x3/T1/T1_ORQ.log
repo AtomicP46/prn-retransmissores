@@ -1,0 +1,5 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T1,2026-12-02T22:20:16.941718,ORQ,,,,,,teste_iniciado,"Um caminho; nós=S,R1,R2,C; leituras=30"
+T1,2026-12-02T22:20:17.108838,ORQ,,,,,,sensor_iniciado,
+T1,2026-12-02T22:21:15.244234,ORQ,,,,,,aguardando_pendentes,6.0s
+T1,2026-12-02T22:21:21.286974,ORQ,,,,,,teste_finalizado,

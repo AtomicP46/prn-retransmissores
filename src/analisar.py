@@ -72,11 +72,13 @@ def imprimir(m):
 
 
 def conferir_t2(m):
-    esperado = {"unicas_entregues": 10, "duplicatas_em_C": 10, "encaminhamentos_retransmissores": 40, "envios_aceitos_total": 60}
-    print("Conferência T2 (esperado → obtido):")
-    for k, v in esperado.items():
-        print(f"  {k}: {v} → {m[k]} {'OK' if m[k] == v else 'DIFERENTE'}")
-    print(f"  envios do sensor: 20 → {m['envios_aceitos_por_no']['S']} {'OK' if m['envios_aceitos_por_no']['S'] == 20 else 'DIFERENTE'}")
+    k = m["leituras_geradas"] // 10 or 1          # 1 = enunciado (10 leituras); 3 = triplo etc.
+    esperado = {"unicas_entregues": 10 * k, "duplicatas_em_C": 10 * k,
+                "encaminhamentos_retransmissores": 40 * k, "envios_aceitos_total": 60 * k}
+    print(f"Conferência T2 ({m['leituras_geradas']} leituras; esperado → obtido):")
+    for k_, v in esperado.items():
+        print(f"  {k_}: {v} → {m[k_]} {'OK' if m[k_] == v else 'DIFERENTE'}")
+    print(f"  envios do sensor: {20 * k} → {m['envios_aceitos_por_no']['S']} {'OK' if m['envios_aceitos_por_no']['S'] == 20 * k else 'DIFERENTE'}")
 
 
 def main():

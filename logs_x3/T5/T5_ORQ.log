@@ -1,0 +1,9 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T5,2026-12-02T22:26:40.533939,ORQ,,,,,,teste_iniciado,"Dois caminhos interrompidos; nós=S,R1,R2,R3,R4,C; leituras=60"
+T5,2026-12-02T22:26:40.746111,ORQ,,,,,,sensor_iniciado,
+T5,2026-12-02T22:27:38.916865,ORQ,,,,,,aguardando_transito,3.0s
+T5,2026-12-02T22:27:41.918621,ORQ,,,,,,no_desligado,R2
+T5,2026-12-02T22:27:41.921104,ORQ,,,,,,no_desligado,R4
+T5,2026-12-02T22:27:41.921104,ORQ,,,,,,interrupcao_confirmada,"desligados: R2,R4; sensor retoma na leitura 31"
+T5,2026-12-02T22:28:41.966954,ORQ,,,,,,aguardando_pendentes,6.0s
+T5,2026-12-02T22:28:47.983886,ORQ,,,,,,teste_finalizado,
