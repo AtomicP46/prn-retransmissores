@@ -1,0 +1,7 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T7,2026-12-02T21:09:26.029461,R1,,,,,,no_iniciado,porta 5001
+T7,2026-12-02T21:09:26.162554,R1,S,1,S,,2,recepcao,
+T7,2026-12-02T21:09:26.162554,R1,S,1,,R2,1,envio_tentativa,
+T7,2026-12-02T21:09:26.162554,R1,S,1,,R2,1,envio_aceito,
+T7,2026-12-02T21:09:26.162554,R1,S,1,S,,2,recepcao,
+T7,2026-12-02T21:09:26.162554,R1,S,1,S,,2,descarte_duplicata,

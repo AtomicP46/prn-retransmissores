@@ -1,0 +1,22 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T1,2026-12-02T21:05:50.857784,C,,,,,,no_iniciado,porta 5005
+T1,2026-12-02T21:05:51.005729,C,S,1,R2,,0,recepcao,
+T1,2026-12-02T21:05:51.005729,C,S,1,R2,,0,entrega_unica,temperatura_c=20.3
+T1,2026-12-02T21:05:53.011517,C,S,2,R2,,0,recepcao,
+T1,2026-12-02T21:05:53.011517,C,S,2,R2,,0,entrega_unica,temperatura_c=20.6
+T1,2026-12-02T21:05:55.013679,C,S,3,R2,,0,recepcao,
+T1,2026-12-02T21:05:55.013679,C,S,3,R2,,0,entrega_unica,temperatura_c=20.9
+T1,2026-12-02T21:05:57.014449,C,S,4,R2,,0,recepcao,
+T1,2026-12-02T21:05:57.014449,C,S,4,R2,,0,entrega_unica,temperatura_c=21.2
+T1,2026-12-02T21:05:59.013132,C,S,5,R2,,0,recepcao,
+T1,2026-12-02T21:05:59.013132,C,S,5,R2,,0,entrega_unica,temperatura_c=21.5
+T1,2026-12-02T21:06:01.014124,C,S,6,R2,,0,recepcao,
+T1,2026-12-02T21:06:01.014124,C,S,6,R2,,0,entrega_unica,temperatura_c=21.8
+T1,2026-12-02T21:06:03.017179,C,S,7,R2,,0,recepcao,
+T1,2026-12-02T21:06:03.017179,C,S,7,R2,,0,entrega_unica,temperatura_c=22.1
+T1,2026-12-02T21:06:05.016162,C,S,8,R2,,0,recepcao,
+T1,2026-12-02T21:06:05.016162,C,S,8,R2,,0,entrega_unica,temperatura_c=22.4
+T1,2026-12-02T21:06:07.017424,C,S,9,R2,,0,recepcao,
+T1,2026-12-02T21:06:07.017424,C,S,9,R2,,0,entrega_unica,temperatura_c=22.7
+T1,2026-12-02T21:06:09.018404,C,S,10,R2,,0,recepcao,
+T1,2026-12-02T21:06:09.018404,C,S,10,R2,,0,entrega_unica,temperatura_c=23.0

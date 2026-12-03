@@ -1,0 +1,5 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T7,2026-12-02T21:09:25.900666,ORQ,,,,,,teste_iniciado,"Pacote repetido; nós=S,R1,R2,C; leituras=1"
+T7,2026-12-02T21:09:26.091183,ORQ,,,,,,sensor_iniciado,
+T7,2026-12-02T21:09:26.170979,ORQ,,,,,,aguardando_pendentes,6.0s
+T7,2026-12-02T21:09:32.183277,ORQ,,,,,,teste_finalizado,

@@ -1,0 +1,62 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T4,2026-12-02T21:07:26.881232,C,,,,,,no_iniciado,porta 5005
+T4,2026-12-02T21:07:27.062905,C,S,1,R2,,0,recepcao,
+T4,2026-12-02T21:07:27.062905,C,S,1,R2,,0,entrega_unica,temperatura_c=20.3
+T4,2026-12-02T21:07:27.062905,C,S,1,R4,,0,recepcao,
+T4,2026-12-02T21:07:27.062905,C,S,1,R4,,0,duplicata,primeira cópia veio de R2
+T4,2026-12-02T21:07:29.064539,C,S,2,R2,,0,recepcao,
+T4,2026-12-02T21:07:29.065676,C,S,2,R2,,0,entrega_unica,temperatura_c=20.6
+T4,2026-12-02T21:07:29.065676,C,S,2,R4,,0,recepcao,
+T4,2026-12-02T21:07:29.065676,C,S,2,R4,,0,duplicata,primeira cópia veio de R2
+T4,2026-12-02T21:07:31.084250,C,S,3,R4,,0,recepcao,
+T4,2026-12-02T21:07:31.086309,C,S,3,R4,,0,entrega_unica,temperatura_c=20.9
+T4,2026-12-02T21:07:31.106043,C,S,3,R2,,0,recepcao,
+T4,2026-12-02T21:07:31.106043,C,S,3,R2,,0,duplicata,primeira cópia veio de R4
+T4,2026-12-02T21:07:33.102493,C,S,4,R2,,0,recepcao,
+T4,2026-12-02T21:07:33.102493,C,S,4,R2,,0,entrega_unica,temperatura_c=21.2
+T4,2026-12-02T21:07:33.102493,C,S,4,R4,,0,recepcao,
+T4,2026-12-02T21:07:33.102493,C,S,4,R4,,0,duplicata,primeira cópia veio de R2
+T4,2026-12-02T21:07:35.085981,C,S,5,R2,,0,recepcao,
+T4,2026-12-02T21:07:35.085981,C,S,5,R2,,0,entrega_unica,temperatura_c=21.5
+T4,2026-12-02T21:07:35.085981,C,S,5,R4,,0,recepcao,
+T4,2026-12-02T21:07:35.085981,C,S,5,R4,,0,duplicata,primeira cópia veio de R2
+T4,2026-12-02T21:07:37.087260,C,S,6,R4,,0,recepcao,
+T4,2026-12-02T21:07:37.087260,C,S,6,R4,,0,entrega_unica,temperatura_c=21.8
+T4,2026-12-02T21:07:37.087793,C,S,6,R2,,0,recepcao,
+T4,2026-12-02T21:07:37.087793,C,S,6,R2,,0,duplicata,primeira cópia veio de R4
+T4,2026-12-02T21:07:39.087454,C,S,7,R2,,0,recepcao,
+T4,2026-12-02T21:07:39.089560,C,S,7,R2,,0,entrega_unica,temperatura_c=22.1
+T4,2026-12-02T21:07:39.089560,C,S,7,R4,,0,recepcao,
+T4,2026-12-02T21:07:39.089560,C,S,7,R4,,0,duplicata,primeira cópia veio de R2
+T4,2026-12-02T21:07:41.088513,C,S,8,R4,,0,recepcao,
+T4,2026-12-02T21:07:41.088513,C,S,8,R4,,0,entrega_unica,temperatura_c=22.4
+T4,2026-12-02T21:07:41.088513,C,S,8,R2,,0,recepcao,
+T4,2026-12-02T21:07:41.088513,C,S,8,R2,,0,duplicata,primeira cópia veio de R4
+T4,2026-12-02T21:07:43.088976,C,S,9,R4,,0,recepcao,
+T4,2026-12-02T21:07:43.088976,C,S,9,R4,,0,entrega_unica,temperatura_c=22.7
+T4,2026-12-02T21:07:43.088976,C,S,9,R2,,0,recepcao,
+T4,2026-12-02T21:07:43.088976,C,S,9,R2,,0,duplicata,primeira cópia veio de R4
+T4,2026-12-02T21:07:45.090336,C,S,10,R2,,0,recepcao,
+T4,2026-12-02T21:07:45.090336,C,S,10,R2,,0,entrega_unica,temperatura_c=23.0
+T4,2026-12-02T21:07:45.090336,C,S,10,R4,,0,recepcao,
+T4,2026-12-02T21:07:45.090336,C,S,10,R4,,0,duplicata,primeira cópia veio de R2
+T4,2026-12-02T21:07:50.167970,C,S,11,R4,,0,recepcao,
+T4,2026-12-02T21:07:50.167970,C,S,11,R4,,0,entrega_unica,temperatura_c=23.3
+T4,2026-12-02T21:07:52.168426,C,S,12,R4,,0,recepcao,
+T4,2026-12-02T21:07:52.193582,C,S,12,R4,,0,entrega_unica,temperatura_c=23.6
+T4,2026-12-02T21:07:54.170500,C,S,13,R4,,0,recepcao,
+T4,2026-12-02T21:07:54.170500,C,S,13,R4,,0,entrega_unica,temperatura_c=23.9
+T4,2026-12-02T21:07:56.171759,C,S,14,R4,,0,recepcao,
+T4,2026-12-02T21:07:56.171759,C,S,14,R4,,0,entrega_unica,temperatura_c=24.2
+T4,2026-12-02T21:07:58.187582,C,S,15,R4,,0,recepcao,
+T4,2026-12-02T21:07:58.187582,C,S,15,R4,,0,entrega_unica,temperatura_c=24.5
+T4,2026-12-02T21:08:00.189812,C,S,16,R4,,0,recepcao,
+T4,2026-12-02T21:08:00.189812,C,S,16,R4,,0,entrega_unica,temperatura_c=24.8
+T4,2026-12-02T21:08:02.189345,C,S,17,R4,,0,recepcao,
+T4,2026-12-02T21:08:02.189345,C,S,17,R4,,0,entrega_unica,temperatura_c=25.1
+T4,2026-12-02T21:08:04.190703,C,S,18,R4,,0,recepcao,
+T4,2026-12-02T21:08:04.190703,C,S,18,R4,,0,entrega_unica,temperatura_c=25.4
+T4,2026-12-02T21:08:06.192340,C,S,19,R4,,0,recepcao,
+T4,2026-12-02T21:08:06.192340,C,S,19,R4,,0,entrega_unica,temperatura_c=25.7
+T4,2026-12-02T21:08:08.192985,C,S,20,R4,,0,recepcao,
+T4,2026-12-02T21:08:08.192985,C,S,20,R4,,0,entrega_unica,temperatura_c=26.0

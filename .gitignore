@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# logs dos testes fazem parte da entrega
+!logs/
+!logs/**/*.log
+!logs_x3/
+!logs_x3/**/*.log
+*.rar

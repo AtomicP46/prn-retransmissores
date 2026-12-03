@@ -1,0 +1,8 @@
+run_id,horario,no,origem,sequencia,remetente,proximo_no,ttl,acao,detalhe
+T3,2026-12-02T21:06:39.377220,ORQ,,,,,,teste_iniciado,"Falha de R1; nós=S,R1,R2,R3,R4,C; leituras=20"
+T3,2026-12-02T21:06:39.587004,ORQ,,,,,,sensor_iniciado,
+T3,2026-12-02T21:06:57.736254,ORQ,,,,,,aguardando_transito,3.0s
+T3,2026-12-02T21:07:00.736150,ORQ,,,,,,no_desligado,R1
+T3,2026-12-02T21:07:00.737683,ORQ,,,,,,interrupcao_confirmada,desligados: R1; sensor retoma na leitura 11
+T3,2026-12-02T21:07:20.765713,ORQ,,,,,,aguardando_pendentes,6.0s
+T3,2026-12-02T21:07:26.777168,ORQ,,,,,,teste_finalizado,
