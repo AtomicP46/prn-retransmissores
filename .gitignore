@@ -228,3 +228,6 @@ __marimo__/
 !logs_x3/
 !logs_x3/**/*.log
 *.rar
+
+!logs/**/*.log
+!logs_x3/**/*.log

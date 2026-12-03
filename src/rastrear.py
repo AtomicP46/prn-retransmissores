@@ -1,10 +1,16 @@
-"""Reconstroi o percurso de uma leitura a partir dos logs de todos os nos.
+"""Reconstrói o percurso de uma leitura a partir dos logs de todos os nós.
 
   python src/rastrear.py logs/T2 --sequencia 5
+
+Os horários do Windows têm resolução de ~15 ms, então eventos de nós diferentes podem
+empatar. O desempate usa a posição do nó no caminho (S, R1/R3, R2/R4, C) e a ordem
+das linhas dentro de cada log.
 """
 import argparse
 import csv
 from pathlib import Path
+
+PROFUNDIDADE = {"S": 0, "R1": 1, "R3": 1, "R2": 2, "R4": 2, "C": 3}
 
 
 def main():
@@ -13,17 +19,14 @@ def main():
     ap.add_argument("--sequencia", type=int, required=True)
     ap.add_argument("--origem", default="S")
     a = ap.parse_args()
-    # No Windows o relogio tem resolucao de ~15 ms, entao eventos de nos diferentes podem ter o MESMO horario.
-    # Para desempatar, ordenamos por (horario, profundidade do no no caminho, ordem das linhas no proprio log).
-    profundidade = {"S": 0, "R1": 1, "R3": 1, "R2": 2, "R4": 2, "C": 3}
     ev = []
-    for arq in Path(a.pasta).glob("*.log"):
+    for arq in sorted(Path(a.pasta).glob("*.log")):
         with open(arq, newline="", encoding="utf-8") as f:
-            for n, e in enumerate(csv.DictReader(f)):
+            for i, e in enumerate(csv.DictReader(f)):
                 if e["sequencia"] == str(a.sequencia) and e["origem"] == a.origem:
-                    e["_chave"] = (e["horario"], profundidade.get(e["no"], 9), n)
+                    e["_ordem"] = (e["horario"], PROFUNDIDADE.get(e["no"], 9), i)
                     ev.append(e)
-    ev.sort(key=lambda e: e["_chave"])
+    ev.sort(key=lambda e: e["_ordem"])
     print(f"Leitura {a.origem}/{a.sequencia} em {a.pasta}: {len(ev)} eventos\n")
     print(f"{'horario':<28}{'no':<5}{'acao':<20}{'remetente':<11}{'proximo':<9}{'ttl':<5}detalhe")
     for e in ev:
